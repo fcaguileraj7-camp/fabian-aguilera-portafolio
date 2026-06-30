@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio profesional de Fabián Aguilera, ingeniero industrial y desarrollador de software.">
+    <title>Fabián Aguilera | Portafolio</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Navegación principal">
+            <a class="navbar__logo" href="#hero" aria-label="Fabián Aguilera, inicio">
+                Fabián Aguilera
+            </a>
+
+            <button
+                class="navbar__toggle"
+                type="button"
+                aria-expanded="false"
+                aria-controls="primary-menu"
+                aria-label="Abrir menú de navegación"
+            >
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </button>
+
+            <ul class="navbar__menu" id="primary-menu">
+                <li><a class="navbar__link" href="#hero">Inicio</a></li>
+                <li><a class="navbar__link" href="#about">Sobre mí</a></li>
+                <li><a class="navbar__link" href="#skills">Habilidades</a></li>
+                <li><a class="navbar__link" href="#experience">Experiencia</a></li>
+                <li><a class="navbar__link" href="#projects">Proyectos</a></li>
+                <li><a class="navbar__link" href="#contact">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="hero" id="hero" aria-labelledby="hero-title">
+            <div class="hero__container container">
+                <div class="hero__content">
+                    <h1 class="hero__title" id="hero-title">Fabián Aguilera</h1>
+                    <p class="hero__subtitle">Ingeniero Industrial <span aria-hidden="true">|</span> Desarrollador de Software</p>
+                    <p class="hero__description">
+                        Me apasiona transformar procesos en soluciones tecnológicas mediante desarrollo backend,
+                        automatización y análisis de datos.
+                    </p>
+
+                    <div class="hero__actions" aria-label="Acciones principales">
+                        <a class="button button--primary" href="#projects">Ver proyectos</a>
+                        <a class="button button--secondary" href="#contact">Contacto</a>
+                    </div>
+                </div>
+
+                <div class="hero__visual" aria-label="Espacio reservado para una fotografía profesional" role="img">
+                    <div class="hero__placeholder-mark" aria-hidden="true"></div>
+                    <span>Fotografía profesional</span>
+                </div>
+            </div>
+        </section>
+        <section id="about"></section>
+        <section id="skills"></section>
+        <section id="experience"></section>
+        <section id="projects"></section>
+        <section id="contact"></section>
+    </main>
+
+    <footer></footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
