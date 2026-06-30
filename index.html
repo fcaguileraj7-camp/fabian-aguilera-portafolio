@@ -70,9 +70,15 @@
                     </div>
                 </div>
 
-                <div class="hero__visual" aria-label="Espacio reservado para una fotografía profesional" role="img">
-                    <div class="hero__placeholder-mark" aria-hidden="true"></div>
-                    <span>Fotografía profesional</span>
+                <div class="hero__visual">
+                    <img
+                        src="assets/images/profile.jpg"
+                        alt="Retrato profesional de Fabián Aguilera"
+                        width="768"
+                        height="1246"
+                        loading="eager"
+                        fetchpriority="high"
+                    >
                 </div>
             </div>
         </section>
@@ -83,12 +89,14 @@
                 </header>
 
                 <div class="about__layout">
-                    <div class="about__visual" role="img" aria-label="Espacio reservado para una fotografía profesional">
-                        <div class="about__portrait" aria-hidden="true">
-                            <span class="about__portrait-head"></span>
-                            <span class="about__portrait-body"></span>
-                        </div>
-                        <span>Fotografía profesional</span>
+                    <div class="about__visual">
+                        <img
+                            src="assets/images/profile.jpg"
+                            alt=""
+                            width="768"
+                            height="1246"
+                            loading="eager"
+                        >
                     </div>
 
                     <div class="about__content">
@@ -241,16 +249,30 @@
 
                 <div class="projects__grid">
                     <article class="project-card">
-                        <div class="project-card__media" role="img" aria-label="Vista previa pendiente de Control de Producción MVP">
+                        <div class="project-card__media">
+                            <img
+                                src="assets/images/control-produccion.png"
+                                alt="Vista previa de Control de Producción MVP"
+                                width="1902"
+                                height="776"
+                                loading="lazy"
+                                decoding="async"
+                            >
                             <span class="project-card__number" aria-hidden="true">01</span>
-                            <span class="project-card__media-icon" aria-hidden="true"></span>
-                            <span>Vista previa</span>
                         </div>
 
                         <div class="project-card__body">
                             <h3>Control de Producción MVP</h3>
-                            <p>Aplicación orientada a la gestión y seguimiento de procesos productivos, desarrollada para apoyar el control de producción y la digitalización de operaciones.</p>
+                            <p class="project-card__description">Aplicación orientada a la gestión y seguimiento de procesos productivos, desarrollada para apoyar el control de producción y la digitalización de operaciones.</p>
 
+                            <div class="project-card__problem">
+                                <span>Problema que resuelve</span>
+                                <p>Digitaliza el seguimiento y control de procesos productivos para mejorar la organización y la toma de decisiones.</p>
+                            </div>
+
+                            <div class="project-card__separator" aria-hidden="true"></div>
+
+                            <p class="project-card__label">Tecnologías</p>
                             <ul class="project-card__technologies" aria-label="Tecnologías utilizadas">
                                 <li>FastAPI</li>
                                 <li>Python</li>
@@ -260,6 +282,8 @@
                                 <li>JavaScript</li>
                             </ul>
 
+                            <p class="project-card__role"><span>Mi rol</span>Backend Developer</p>
+
                             <div class="project-card__actions">
                                 <a
                                     class="project-card__button project-card__button--primary"
@@ -267,26 +291,41 @@
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     aria-label="Ver repositorio de Control de Producción MVP en una nueva pestaña"
-                                >Ver repositorio</a>
-                                <button class="project-card__button" type="button" disabled aria-label="Demo de Control de Producción MVP no disponible">Ver demo</button>
+                                >GitHub</a>
                             </div>
                         </div>
                     </article>
 
                     <article class="project-card">
-                        <div class="project-card__media" role="img" aria-label="Vista previa pendiente de Sistema de Inventario con Python">
+                        <div class="project-card__media">
+                            <img
+                                src="assets/images/inventario.png"
+                                alt="Vista previa de Sistema de Inventario con Python"
+                                width="900"
+                                height="550"
+                                loading="lazy"
+                                decoding="async"
+                            >
                             <span class="project-card__number" aria-hidden="true">02</span>
-                            <span class="project-card__media-icon" aria-hidden="true"></span>
-                            <span>Vista previa</span>
                         </div>
 
                         <div class="project-card__body">
                             <h3>Sistema de Inventario con Python</h3>
-                            <p>Sistema desarrollado en Python para gestionar inventarios, fortaleciendo la lógica de programación y la automatización de procesos.</p>
+                            <p class="project-card__description">Sistema desarrollado en Python para gestionar inventarios, fortaleciendo la lógica de programación y la automatización de procesos.</p>
 
+                            <div class="project-card__problem">
+                                <span>Problema que resuelve</span>
+                                <p>Automatiza el registro y control de inventarios mediante lógica desarrollada en Python.</p>
+                            </div>
+
+                            <div class="project-card__separator" aria-hidden="true"></div>
+
+                            <p class="project-card__label">Tecnologías</p>
                             <ul class="project-card__technologies" aria-label="Tecnologías utilizadas">
                                 <li>Python</li>
                             </ul>
+
+                            <p class="project-card__role"><span>Mi rol</span>Backend Developer</p>
 
                             <div class="project-card__actions">
                                 <a
@@ -295,28 +334,43 @@
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     aria-label="Ver repositorio de Sistema de Inventario con Python en una nueva pestaña"
-                                >Ver repositorio</a>
-                                <button class="project-card__button" type="button" disabled aria-label="Demo de Sistema de Inventario con Python no disponible">Ver demo</button>
+                                >GitHub</a>
                             </div>
                         </div>
                     </article>
 
                     <article class="project-card">
-                        <div class="project-card__media" role="img" aria-label="Vista previa pendiente de Proyecto E-commerce">
+                        <div class="project-card__media">
+                            <img
+                                src="assets/images/ecommerce.png"
+                                alt="Vista previa de Proyecto E-commerce"
+                                width="1896"
+                                height="875"
+                                loading="lazy"
+                                decoding="async"
+                            >
                             <span class="project-card__number" aria-hidden="true">03</span>
-                            <span class="project-card__media-icon" aria-hidden="true"></span>
-                            <span>Vista previa</span>
                         </div>
 
                         <div class="project-card__body">
                             <h3>Proyecto E-commerce</h3>
-                            <p>Sitio web orientado al comercio electrónico, enfocado en la experiencia del usuario, navegación y diseño responsive.</p>
+                            <p class="project-card__description">Sitio web orientado al comercio electrónico, enfocado en la experiencia del usuario, navegación y diseño responsive.</p>
 
+                            <div class="project-card__problem">
+                                <span>Problema que resuelve</span>
+                                <p>Implementa una experiencia de compra intuitiva mediante una interfaz web responsive.</p>
+                            </div>
+
+                            <div class="project-card__separator" aria-hidden="true"></div>
+
+                            <p class="project-card__label">Tecnologías</p>
                             <ul class="project-card__technologies" aria-label="Tecnologías utilizadas">
                                 <li>HTML</li>
                                 <li>CSS</li>
                                 <li>JavaScript</li>
                             </ul>
+
+                            <p class="project-card__role"><span>Mi rol</span>Backend Developer</p>
 
                             <div class="project-card__actions">
                                 <a
@@ -325,28 +379,43 @@
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     aria-label="Ver repositorio de Proyecto E-commerce en una nueva pestaña"
-                                >Ver repositorio</a>
-                                <button class="project-card__button" type="button" disabled aria-label="Demo de Proyecto E-commerce no disponible">Ver demo</button>
+                                >GitHub</a>
                             </div>
                         </div>
                     </article>
 
                     <article class="project-card">
-                        <div class="project-card__media" role="img" aria-label="Vista previa pendiente de Sistema Comunitario de Préstamo de Herramientas">
+                        <div class="project-card__media">
+                            <img
+                                src="assets/images/prestamo-herramientas.png"
+                                alt="Vista previa de Sistema Comunitario de Préstamo de Herramientas"
+                                width="293"
+                                height="240"
+                                loading="lazy"
+                                decoding="async"
+                            >
                             <span class="project-card__number" aria-hidden="true">04</span>
-                            <span class="project-card__media-icon" aria-hidden="true"></span>
-                            <span>Vista previa</span>
                         </div>
 
                         <div class="project-card__body">
                             <h3>Sistema Comunitario de Préstamo de Herramientas</h3>
-                            <p>Aplicación para gestionar el préstamo y control de herramientas mediante una estructura organizada de datos.</p>
+                            <p class="project-card__description">Aplicación para gestionar el préstamo y control de herramientas mediante una estructura organizada de datos.</p>
 
+                            <div class="project-card__problem">
+                                <span>Problema que resuelve</span>
+                                <p>Facilita el préstamo y seguimiento de herramientas dentro de una comunidad.</p>
+                            </div>
+
+                            <div class="project-card__separator" aria-hidden="true"></div>
+
+                            <p class="project-card__label">Tecnologías</p>
                             <ul class="project-card__technologies" aria-label="Tecnologías utilizadas">
                                 <li>HTML</li>
                                 <li>CSS</li>
                                 <li>JavaScript</li>
                             </ul>
+
+                            <p class="project-card__role"><span>Mi rol</span>Backend Developer</p>
 
                             <div class="project-card__actions">
                                 <a
@@ -355,28 +424,43 @@
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     aria-label="Ver repositorio de Sistema Comunitario de Préstamo de Herramientas en una nueva pestaña"
-                                >Ver repositorio</a>
-                                <button class="project-card__button" type="button" disabled aria-label="Demo de Sistema Comunitario de Préstamo de Herramientas no disponible">Ver demo</button>
+                                >GitHub</a>
                             </div>
                         </div>
                     </article>
 
                     <article class="project-card">
-                        <div class="project-card__media" role="img" aria-label="Vista previa pendiente de Infusión - Código Descafeinado">
+                        <div class="project-card__media">
+                            <img
+                                src="assets/images/infusion.png"
+                                alt="Vista previa de Infusión – Código Descafeinado"
+                                width="1195"
+                                height="796"
+                                loading="lazy"
+                                decoding="async"
+                            >
                             <span class="project-card__number" aria-hidden="true">05</span>
-                            <span class="project-card__media-icon" aria-hidden="true"></span>
-                            <span>Vista previa</span>
                         </div>
 
                         <div class="project-card__body">
-                            <h3>Infusión - Código Descafeinado</h3>
-                            <p>Landing Page desarrollada para una marca conceptual, enfocada en diseño web, identidad visual y experiencia de usuario.</p>
+                            <h3>Infusión – Código Descafeinado</h3>
+                            <p class="project-card__description">Landing Page desarrollada para una marca conceptual, enfocada en diseño web, identidad visual y experiencia de usuario.</p>
 
+                            <div class="project-card__problem">
+                                <span>Problema que resuelve</span>
+                                <p>Presenta una identidad visual moderna para una marca conceptual mediante una Landing Page.</p>
+                            </div>
+
+                            <div class="project-card__separator" aria-hidden="true"></div>
+
+                            <p class="project-card__label">Tecnologías</p>
                             <ul class="project-card__technologies" aria-label="Tecnologías utilizadas">
                                 <li>HTML</li>
                                 <li>CSS</li>
                                 <li>JavaScript</li>
                             </ul>
+
+                            <p class="project-card__role"><span>Mi rol</span>Backend Developer</p>
 
                             <div class="project-card__actions">
                                 <a
@@ -384,9 +468,8 @@
                                     href="https://github.com/fcaguileraj7-camp/infusion-codigo-descafeinado"
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    aria-label="Ver repositorio de Infusión - Código Descafeinado en una nueva pestaña"
-                                >Ver repositorio</a>
-                                <button class="project-card__button" type="button" disabled aria-label="Demo de Infusión - Código Descafeinado no disponible">Ver demo</button>
+                                    aria-label="Ver repositorio de Infusión – Código Descafeinado en una nueva pestaña"
+                                >GitHub</a>
                             </div>
                         </div>
                     </article>
