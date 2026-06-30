@@ -1,3 +1,6 @@
+// Confirma que JavaScript está disponible para habilitar el menú interactivo.
+document.documentElement.classList.remove("no-js");
+
 // Control accesible del menú de navegación para dispositivos móviles.
 const menuToggle = document.querySelector(".navbar__toggle");
 const primaryMenu = document.querySelector("#primary-menu");

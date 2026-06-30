@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: sitemap.xml
+Sitemap: https://fcaguileraj7-camp.github.io/fabian-aguilera-portafolio/sitemap.xml

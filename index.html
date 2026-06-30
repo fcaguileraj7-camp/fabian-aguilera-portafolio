@@ -1,11 +1,21 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" class="no-js">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Portafolio profesional de Fabián Aguilera, ingeniero industrial y desarrollador de software.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0d1117">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_CO">
+    <meta property="og:title" content="Fabián Aguilera | Portafolio">
+    <meta property="og:description" content="Portafolio profesional de Fabián Aguilera, ingeniero industrial y desarrollador de software.">
+    <meta property="og:url" content="https://fcaguileraj7-camp.github.io/fabian-aguilera-portafolio/">
+
     <title>Fabián Aguilera | Portafolio</title>
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="canonical" href="https://fcaguileraj7-camp.github.io/fabian-aguilera-portafolio/">
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
@@ -383,10 +393,121 @@
                 </div>
             </div>
         </section>
-        <section id="contact"></section>
+        <section class="content-section contact" id="contact" aria-labelledby="contact-title">
+            <div class="container">
+                <header class="section-heading contact__heading">
+                    <h2 id="contact-title">Contacto</h2>
+                    <p>
+                        <span>¿Tienes una idea, proyecto o una oportunidad profesional?</span>
+                        <span>Estoy abierto a colaborar en nuevos retos relacionados con desarrollo de software, automatización, análisis de datos y optimización de procesos.</span>
+                    </p>
+                </header>
+
+                <div class="contact__layout">
+                    <form class="contact-form" action="#" method="post">
+                        <div class="contact-form__grid">
+                            <div class="form-field">
+                                <label for="name">Nombre <span aria-hidden="true">*</span><span class="visually-hidden"> (obligatorio)</span></label>
+                                <input id="name" name="name" type="text" autocomplete="name" required>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="email">Correo electrónico <span aria-hidden="true">*</span><span class="visually-hidden"> (obligatorio)</span></label>
+                                <input id="email" name="email" type="email" autocomplete="email" required>
+                            </div>
+
+                            <div class="form-field form-field--full">
+                                <label for="subject">Asunto <span aria-hidden="true">*</span><span class="visually-hidden"> (obligatorio)</span></label>
+                                <input id="subject" name="subject" type="text" required>
+                            </div>
+
+                            <div class="form-field form-field--full">
+                                <label for="message">Mensaje <span aria-hidden="true">*</span><span class="visually-hidden"> (obligatorio)</span></label>
+                                <textarea id="message" name="message" rows="7" required></textarea>
+                            </div>
+                        </div>
+
+                        <button class="contact-form__submit" type="submit">Enviar</button>
+                    </form>
+
+                    <aside class="contact-info" aria-labelledby="contact-info-title">
+                        <h3 id="contact-info-title">Información de contacto</h3>
+
+                        <address>
+                            <ul class="contact-info__list">
+                                <li>
+                                    <div class="contact-info__icon" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" focusable="false">
+                                            <path d="M4 5h16v14H4zM4 7l8 6 8-6" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <span class="contact-info__label">Correo</span>
+                                        <a href="mailto:fabianaguileraj7@gmail.com">fabianaguileraj7@gmail.com</a>
+                                    </div>
+                                </li>
+
+                                <li>
+                                    <div class="contact-info__icon" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" focusable="false">
+                                            <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.66-.22.66-.48v-1.86c-2.78.6-3.37-1.18-3.37-1.18-.45-1.15-1.11-1.46-1.11-1.46-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.64-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.58 9.58 0 0 1 12 6.84c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.17.58.67.48A10 10 0 0 0 12 2z" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <span class="contact-info__label">GitHub</span>
+                                        <a href="https://github.com/fcaguileraj7-camp" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Fabián Aguilera, se abre en una nueva pestaña">fcaguileraj7-camp</a>
+                                    </div>
+                                </li>
+
+                                <li>
+                                    <div class="contact-info__icon" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" focusable="false">
+                                            <path d="M6 9v9M6 6v.01M10 18v-5a4 4 0 0 1 8 0v5M10 9v9" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <span class="contact-info__label">LinkedIn</span>
+                                        <span class="contact-info__pending">Próximamente</span>
+                                    </div>
+                                </li>
+
+                                <li>
+                                    <div class="contact-info__icon" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" focusable="false">
+                                            <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z" />
+                                            <circle cx="12" cy="10" r="2.5" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <span class="contact-info__label">Ubicación</span>
+                                        <span>Bucaramanga, Colombia</span>
+                                    </div>
+                                </li>
+                            </ul>
+                        </address>
+                    </aside>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <footer></footer>
+    <footer class="site-footer">
+        <div class="site-footer__container container">
+            <div class="site-footer__identity">
+                <p class="site-footer__name">Fabián Aguilera</p>
+                <p>© <time datetime="2026">2026</time> Todos los derechos reservados.</p>
+            </div>
+
+            <p class="site-footer__built-with">Desarrollado con HTML5, CSS3 y JavaScript.</p>
+
+            <a class="back-to-top" href="#hero" aria-label="Volver al inicio de la página">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m6 15 6-6 6 6" />
+                </svg>
+                <span>Volver al inicio</span>
+            </a>
+        </div>
+    </footer>
 
     <script src="assets/js/main.js"></script>
 </body>
