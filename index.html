@@ -20,6 +20,56 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/styles.css">
+
+    <style>
+        :root {
+            --color-background: #101720;
+            --color-surface: #151f2c;
+            --color-surface-elevated: #1a2736;
+            --color-text: #f1f5f9;
+            --color-text-muted: #b2c0ce;
+            --color-border: #2a394b;
+            --color-border-strong: #42586d;
+            --color-accent: #dceaff;
+            --color-accent-contrast: #122238;
+            --color-focus: #a4c7f4;
+            --container-width: 69rem;
+        }
+        .hero { background: radial-gradient(ellipse at 84% 28%, #22334b 0%, transparent 55%); }
+        .hero .eyebrow { margin: 0 0 .65rem; color: #abc8ed; letter-spacing: .12em; }
+        .hero__title { max-width: 16ch; letter-spacing: -.055em; }
+        .hero__subtitle { max-width: 37rem; }
+        .hero__description { max-width: 46ch; }
+        .hero__visual { width: min(100%, 20rem); box-shadow: 0 18px 56px #05090f65; }
+        .hero__visual img { object-position: center; }
+        .content-section { padding-block: clamp(2.75rem, 6.2vw, 5.25rem); }
+        .section-heading h2 { letter-spacing: -.035em; }
+        .projects__heading { max-width: 42rem; }
+        .projects__grid { grid-template-columns: minmax(0, 1fr); gap: 1.15rem; }
+        .projects__grid .project-card { grid-column: auto; min-width: 0; }
+        .project-card:hover { transform: none; }
+        .project-card__media { aspect-ratio: 16 / 9; }
+        .project-card__media--text {
+            display: grid;
+            place-content: center;
+            gap: .55rem;
+            padding: 1rem;
+            text-align: center;
+            background: linear-gradient(145deg, #23374d, #172535);
+        }
+        .project-card__media--text span { color: #b8d1f0; font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; font-weight: 700; }
+        .project-card__media--text strong { color: #f2f6fc; font-size: clamp(1rem, 2vw, 1.22rem); }
+        .project-card__media--text::after { display: none; }
+        .project-card__body { gap: .68rem; padding: 1.15rem; }
+        .project-card__description, .project-card__role { margin: 0; }
+        .project-card__actions { margin-top: auto; padding-top: .35rem; }
+        .more-projects { margin-top: 1.25rem; border: 1px solid var(--color-border); border-radius: .75rem; padding: .85rem 1rem; }
+        .more-projects summary { cursor: pointer; font-weight: 600; color: #dceaff; }
+        .more-projects[open] > .projects__grid { margin-top: 1rem; }
+        @media (min-width: 40rem) { .projects__grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+        @media (min-width: 65rem) { .projects__grid { grid-template-columns: repeat(3,minmax(0,1fr)); } }
+        @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; } }
+    </style>
 </head>
 <body>
     <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
@@ -57,11 +107,12 @@
         <section class="hero" id="hero" aria-labelledby="hero-title">
             <div class="hero__container container">
                 <div class="hero__content">
+                    <p class="eyebrow">Bucaramanga, Colombia</p>
                     <h1 class="hero__title" id="hero-title">Fabián Aguilera</h1>
-                    <p class="hero__subtitle">Ingeniero Industrial <span aria-hidden="true">|</span> Desarrollador de Software</p>
+                    <p class="hero__subtitle">Ingeniero industrial <span aria-hidden="true">|</span> Desarrollo backend y automatización</p>
                     <p class="hero__description">
-                        Desarrollo soluciones con Python, FastAPI y SQL para organizar la producción,
-                        automatizar tareas y convertir datos en decisiones.
+                        Combino mi experiencia en producción con el desarrollo de APIs y herramientas que simplifican tareas operativas.
+                    
                     </p>
 
                     <div class="hero__actions" aria-label="Acciones principales">
@@ -74,8 +125,8 @@
                     <img
                         src="assets/images/profile.jpg"
                         alt="Retrato profesional de Fabián Aguilera"
-                        width="768"
-                        height="1246"
+                        width="560"
+                        height="700"
                         loading="eager"
                         fetchpriority="high"
                     >
@@ -108,6 +159,235 @@
             </div>
         </section>
 
+
+        <section class="content-section projects" id="projects" aria-labelledby="projects-title">
+            <div class="container">
+                <header class="section-heading projects__heading">
+                    <p class="eyebrow">Trabajo seleccionado</p>
+                    <h2 id="projects-title">Proyectos destacados</h2>
+                    <p>Tres proyectos que muestran cómo trabajo con procesos, desarrollo backend y automatización.</p>
+                </header>
+                <div class="projects__grid">
+                    <article class="project-card">
+                        <div class="project-card__media">
+                            <img src="assets/images/control-produccion.png" alt="Control de Producción MVP: vista del buscador y la tabla de inventario" width="1902" height="776" loading="lazy" decoding="async">
+                        </div>
+                        <div class="project-card__body">
+                            <h3>Control de Producción MVP</h3>
+                            <p class="project-card__description">Prototipo web para consultar inventario de piezas y dar seguimiento a procesos productivos.</p>
+                            <p class="project-card__role"><span>Mi aporte</span>Desarrollé la API y el almacenamiento de datos para registrar y consultar información operativa.</p>
+                            <ul class="project-card__technologies" aria-label="Tecnologías utilizadas"><li>Python</li><li>FastAPI</li><li>SQLite</li></ul>
+                            <div class="project-card__actions">
+                                <a class="project-card__button project-card__button--primary" href="https://github.com/fcaguileraj7-camp/control-produccion-mvp" target="_blank" rel="noopener noreferrer" aria-label="Ver código: Control de Producción MVP">Ver código</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-card__media project-card__media--text" aria-hidden="true">
+                            <span>Proyecto en equipo</span><strong>Gestión de talleres e inscripciones</strong>
+                        </div>
+                        <div class="project-card__body">
+                            <h3>CampusTech Mentorship</h3>
+                            <p class="project-card__description">Plataforma académica para gestionar talleres, inscripciones y accesos según el rol.</p>
+                            <p class="project-card__role"><span>Mi aporte</span>Preparé la base de la API, implementé el inicio de sesión y la navegación por roles en el frontend, y participé en la integración final.</p>
+                            <ul class="project-card__technologies" aria-label="Tecnologías utilizadas"><li>Java 21</li><li>Spring Boot</li><li>PostgreSQL</li></ul>
+                            <div class="project-card__actions">
+                                <a class="project-card__button project-card__button--primary" href="https://github.com/fcaguileraj7-camp/CampusTech_mentorship/pull/11" target="_blank" rel="noopener noreferrer" aria-label="Ver entrega en GitHub: CampusTech Mentorship">Ver entrega en GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-card__media project-card__media--text" aria-hidden="true">
+                            <span>Automatización</span><strong>Telegram · n8n · Google Sheets</strong>
+                        </div>
+                        <div class="project-card__body">
+                            <h3>AgendaBot</h3>
+                            <p class="project-card__description">Bot académico para gestionar citas, tareas y recordatorios desde Telegram.</p>
+                            <p class="project-card__role"><span>Mi aporte</span>Diseñé los flujos en n8n y conecté el menú de Telegram con Google Sheets.</p>
+                            <ul class="project-card__technologies" aria-label="Tecnologías utilizadas"><li>n8n</li><li>Google Sheets</li><li>JavaScript</li></ul>
+                            <div class="project-card__actions">
+                                <a class="project-card__button project-card__button--primary" href="https://github.com/fcaguileraj7-camp/Proyecto_IA_Nivel1_AguileraFabian" target="_blank" rel="noopener noreferrer" aria-label="Ver código: AgendaBot">Ver código</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <details class="more-projects">
+                    <summary>Ver otros proyectos</summary>
+                    <div class="projects__grid">
+                        <article class="project-card">
+                        <div class="project-card__media">
+                            <img
+                                src="assets/images/inventario.png"
+                                alt="Vista previa de Sistema de Inventario con Python"
+                                width="900"
+                                height="550"
+                                loading="lazy"
+                                decoding="async"
+                            >
+                        </div>
+
+                        <div class="project-card__body">
+                            <h3>Sistema de Inventario con Python</h3>
+                            <p class="project-card__description">Sistema desarrollado en Python para gestionar inventarios, fortaleciendo la lógica de programación y la automatización de procesos.</p>
+
+                            <div class="project-card__problem">
+                                <span>Problema que resuelve</span>
+                                <p>Automatiza el registro y control de inventarios mediante lógica desarrollada en Python.</p>
+                            </div>
+
+                            <div class="project-card__separator" aria-hidden="true"></div>
+
+                            <p class="project-card__label">Tecnologías</p>
+                            <ul class="project-card__technologies" aria-label="Tecnologías utilizadas">
+                                <li>Python</li>
+                            </ul>
+
+                            <p class="project-card__role"><span>Enfoque del proyecto</span>Automatización con Python</p>
+
+                            <div class="project-card__actions">
+                                <a
+                                    class="project-card__button project-card__button--primary"
+                                    href="https://github.com/fcaguileraj7-camp/Ejercicio-IA-con-Python---Sistema-de-Inventario"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="Ver repositorio de Sistema de Inventario con Python en una nueva pestaña"
+                                >Ver código en GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+                        <article class="project-card">
+                        <div class="project-card__media">
+                            <img
+                                src="assets/images/ecommerce.png"
+                                alt="Vista previa de Proyecto E-commerce"
+                                width="1896"
+                                height="875"
+                                loading="lazy"
+                                decoding="async"
+                            >
+                        </div>
+
+                        <div class="project-card__body">
+                            <h3>Proyecto E-commerce</h3>
+                            <p class="project-card__description">Sitio web orientado al comercio electrónico, enfocado en la experiencia del usuario, navegación y diseño responsive.</p>
+
+                            <div class="project-card__problem">
+                                <span>Problema que resuelve</span>
+                                <p>Implementa una experiencia de compra intuitiva mediante una interfaz web responsive.</p>
+                            </div>
+
+                            <div class="project-card__separator" aria-hidden="true"></div>
+
+                            <p class="project-card__label">Tecnologías</p>
+                            <ul class="project-card__technologies" aria-label="Tecnologías utilizadas">
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                            </ul>
+
+                            <p class="project-card__role"><span>Enfoque del proyecto</span>Desarrollo frontend</p>
+
+                            <div class="project-card__actions">
+                                <a
+                                    class="project-card__button project-card__button--primary"
+                                    href="https://github.com/fcaguileraj7-camp/Proyecto_E-commerce_AguileraFabian"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="Ver repositorio de Proyecto E-commerce en una nueva pestaña"
+                                >Ver código en GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+                        <article class="project-card">
+                        <div class="project-card__media">
+                            <img
+                                src="assets/images/prestamo-herramientas.png"
+                                alt="Vista previa de Sistema Comunitario de Préstamo de Herramientas"
+                                width="293"
+                                height="240"
+                                loading="lazy"
+                                decoding="async"
+                            >
+                        </div>
+
+                        <div class="project-card__body">
+                            <h3>Sistema Comunitario de Préstamo de Herramientas</h3>
+                            <p class="project-card__description">Aplicación para gestionar el préstamo y control de herramientas mediante una estructura organizada de datos.</p>
+
+                            <div class="project-card__problem">
+                                <span>Problema que resuelve</span>
+                                <p>Facilita el préstamo y seguimiento de herramientas dentro de una comunidad.</p>
+                            </div>
+
+                            <div class="project-card__separator" aria-hidden="true"></div>
+
+                            <p class="project-card__label">Tecnologías</p>
+                            <ul class="project-card__technologies" aria-label="Tecnologías utilizadas">
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                            </ul>
+
+                            <p class="project-card__role"><span>Enfoque del proyecto</span>Desarrollo web</p>
+
+                            <div class="project-card__actions">
+                                <a
+                                    class="project-card__button project-card__button--primary"
+                                    href="https://github.com/fcaguileraj7-camp/Sistema-Comunitario-de-Pr-stamo-de-Herramientas"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="Ver repositorio de Sistema Comunitario de Préstamo de Herramientas en una nueva pestaña"
+                                >Ver código en GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+                        <article class="project-card">
+                        <div class="project-card__media">
+                            <img
+                                src="assets/images/infusion.png"
+                                alt="Vista previa de Infusión – Código Descafeinado"
+                                width="1195"
+                                height="796"
+                                loading="lazy"
+                                decoding="async"
+                            >
+                        </div>
+
+                        <div class="project-card__body">
+                            <h3>Infusión – Código Descafeinado</h3>
+                            <p class="project-card__description">Landing Page desarrollada para una marca conceptual, enfocada en diseño web, identidad visual y experiencia de usuario.</p>
+
+                            <div class="project-card__problem">
+                                <span>Problema que resuelve</span>
+                                <p>Presenta una identidad visual moderna para una marca conceptual mediante una Landing Page.</p>
+                            </div>
+
+                            <div class="project-card__separator" aria-hidden="true"></div>
+
+                            <p class="project-card__label">Tecnologías</p>
+                            <ul class="project-card__technologies" aria-label="Tecnologías utilizadas">
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                            </ul>
+
+                            <p class="project-card__role"><span>Enfoque del proyecto</span>Diseño y desarrollo frontend</p>
+
+                            <div class="project-card__actions">
+                                <a
+                                    class="project-card__button project-card__button--primary"
+                                    href="https://github.com/fcaguileraj7-camp/infusion-codigo-descafeinado"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="Ver repositorio de Infusión – Código Descafeinado en una nueva pestaña"
+                                >Ver código en GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+                    </div>
+                </details>
+            </div>
+        </section>
         <section class="content-section skills" id="skills" aria-labelledby="skills-title">
             <div class="container">
                 <header class="section-heading">
@@ -125,6 +405,7 @@
                         <ul>
                             <li>Python</li>
                             <li>FastAPI</li>
+                            <li>Java y Spring Boot</li>
                             <li>APIs REST</li>
                         </ul>
                     </article>
@@ -238,237 +519,7 @@
                 </ol>
             </div>
         </section>
-        <section class="content-section projects" id="projects" aria-labelledby="projects-title">
-            <div class="container">
-                <header class="section-heading projects__heading">
-                    <h2 id="projects-title">Proyectos</h2>
-                    <p>Algunos de los proyectos en los que he aplicado mis conocimientos en desarrollo de software, automatización y optimización de procesos.</p>
-                </header>
-
-                <div class="projects__grid">
-                    <article class="project-card">
-                        <div class="project-card__media">
-                            <img
-                                src="assets/images/control-produccion.png"
-                                alt="Vista previa de Control de Producción MVP"
-                                width="1902"
-                                height="776"
-                                loading="lazy"
-                                decoding="async"
-                            >
-                        </div>
-
-                        <div class="project-card__body">
-                            <h3>Control de Producción MVP</h3>
-                            <p class="project-card__description">Aplicación orientada a la gestión y seguimiento de procesos productivos, desarrollada para apoyar el control de producción y la digitalización de operaciones.</p>
-
-                            <div class="project-card__problem">
-                                <span>Problema que resuelve</span>
-                                <p>Digitaliza el seguimiento y control de procesos productivos para mejorar la organización y la toma de decisiones.</p>
-                            </div>
-
-                            <div class="project-card__separator" aria-hidden="true"></div>
-
-                            <p class="project-card__label">Tecnologías</p>
-                            <ul class="project-card__technologies" aria-label="Tecnologías utilizadas">
-                                <li>FastAPI</li>
-                                <li>Python</li>
-                                <li>SQLite</li>
-                                <li>HTML</li>
-                                <li>CSS</li>
-                                <li>JavaScript</li>
-                            </ul>
-
-                            <p class="project-card__role"><span>Enfoque del proyecto</span>Desarrollo backend</p>
-
-                            <div class="project-card__actions">
-                                <a
-                                    class="project-card__button project-card__button--primary"
-                                    href="https://github.com/fcaguileraj7-camp/control-produccion-mvp"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    aria-label="Ver repositorio de Control de Producción MVP en una nueva pestaña"
-                                >Ver código en GitHub</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-card__media">
-                            <img
-                                src="assets/images/inventario.png"
-                                alt="Vista previa de Sistema de Inventario con Python"
-                                width="900"
-                                height="550"
-                                loading="lazy"
-                                decoding="async"
-                            >
-                        </div>
-
-                        <div class="project-card__body">
-                            <h3>Sistema de Inventario con Python</h3>
-                            <p class="project-card__description">Sistema desarrollado en Python para gestionar inventarios, fortaleciendo la lógica de programación y la automatización de procesos.</p>
-
-                            <div class="project-card__problem">
-                                <span>Problema que resuelve</span>
-                                <p>Automatiza el registro y control de inventarios mediante lógica desarrollada en Python.</p>
-                            </div>
-
-                            <div class="project-card__separator" aria-hidden="true"></div>
-
-                            <p class="project-card__label">Tecnologías</p>
-                            <ul class="project-card__technologies" aria-label="Tecnologías utilizadas">
-                                <li>Python</li>
-                            </ul>
-
-                            <p class="project-card__role"><span>Enfoque del proyecto</span>Automatización con Python</p>
-
-                            <div class="project-card__actions">
-                                <a
-                                    class="project-card__button project-card__button--primary"
-                                    href="https://github.com/fcaguileraj7-camp/Ejercicio-IA-con-Python---Sistema-de-Inventario"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    aria-label="Ver repositorio de Sistema de Inventario con Python en una nueva pestaña"
-                                >Ver código en GitHub</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-card__media">
-                            <img
-                                src="assets/images/ecommerce.png"
-                                alt="Vista previa de Proyecto E-commerce"
-                                width="1896"
-                                height="875"
-                                loading="lazy"
-                                decoding="async"
-                            >
-                        </div>
-
-                        <div class="project-card__body">
-                            <h3>Proyecto E-commerce</h3>
-                            <p class="project-card__description">Sitio web orientado al comercio electrónico, enfocado en la experiencia del usuario, navegación y diseño responsive.</p>
-
-                            <div class="project-card__problem">
-                                <span>Problema que resuelve</span>
-                                <p>Implementa una experiencia de compra intuitiva mediante una interfaz web responsive.</p>
-                            </div>
-
-                            <div class="project-card__separator" aria-hidden="true"></div>
-
-                            <p class="project-card__label">Tecnologías</p>
-                            <ul class="project-card__technologies" aria-label="Tecnologías utilizadas">
-                                <li>HTML</li>
-                                <li>CSS</li>
-                                <li>JavaScript</li>
-                            </ul>
-
-                            <p class="project-card__role"><span>Enfoque del proyecto</span>Desarrollo frontend</p>
-
-                            <div class="project-card__actions">
-                                <a
-                                    class="project-card__button project-card__button--primary"
-                                    href="https://github.com/fcaguileraj7-camp/Proyecto_E-commerce_AguileraFabian"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    aria-label="Ver repositorio de Proyecto E-commerce en una nueva pestaña"
-                                >Ver código en GitHub</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-card__media">
-                            <img
-                                src="assets/images/prestamo-herramientas.png"
-                                alt="Vista previa de Sistema Comunitario de Préstamo de Herramientas"
-                                width="293"
-                                height="240"
-                                loading="lazy"
-                                decoding="async"
-                            >
-                        </div>
-
-                        <div class="project-card__body">
-                            <h3>Sistema Comunitario de Préstamo de Herramientas</h3>
-                            <p class="project-card__description">Aplicación para gestionar el préstamo y control de herramientas mediante una estructura organizada de datos.</p>
-
-                            <div class="project-card__problem">
-                                <span>Problema que resuelve</span>
-                                <p>Facilita el préstamo y seguimiento de herramientas dentro de una comunidad.</p>
-                            </div>
-
-                            <div class="project-card__separator" aria-hidden="true"></div>
-
-                            <p class="project-card__label">Tecnologías</p>
-                            <ul class="project-card__technologies" aria-label="Tecnologías utilizadas">
-                                <li>HTML</li>
-                                <li>CSS</li>
-                                <li>JavaScript</li>
-                            </ul>
-
-                            <p class="project-card__role"><span>Enfoque del proyecto</span>Desarrollo web</p>
-
-                            <div class="project-card__actions">
-                                <a
-                                    class="project-card__button project-card__button--primary"
-                                    href="https://github.com/fcaguileraj7-camp/Sistema-Comunitario-de-Pr-stamo-de-Herramientas"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    aria-label="Ver repositorio de Sistema Comunitario de Préstamo de Herramientas en una nueva pestaña"
-                                >Ver código en GitHub</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-card__media">
-                            <img
-                                src="assets/images/infusion.png"
-                                alt="Vista previa de Infusión – Código Descafeinado"
-                                width="1195"
-                                height="796"
-                                loading="lazy"
-                                decoding="async"
-                            >
-                        </div>
-
-                        <div class="project-card__body">
-                            <h3>Infusión – Código Descafeinado</h3>
-                            <p class="project-card__description">Landing Page desarrollada para una marca conceptual, enfocada en diseño web, identidad visual y experiencia de usuario.</p>
-
-                            <div class="project-card__problem">
-                                <span>Problema que resuelve</span>
-                                <p>Presenta una identidad visual moderna para una marca conceptual mediante una Landing Page.</p>
-                            </div>
-
-                            <div class="project-card__separator" aria-hidden="true"></div>
-
-                            <p class="project-card__label">Tecnologías</p>
-                            <ul class="project-card__technologies" aria-label="Tecnologías utilizadas">
-                                <li>HTML</li>
-                                <li>CSS</li>
-                                <li>JavaScript</li>
-                            </ul>
-
-                            <p class="project-card__role"><span>Enfoque del proyecto</span>Diseño y desarrollo frontend</p>
-
-                            <div class="project-card__actions">
-                                <a
-                                    class="project-card__button project-card__button--primary"
-                                    href="https://github.com/fcaguileraj7-camp/infusion-codigo-descafeinado"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    aria-label="Ver repositorio de Infusión – Código Descafeinado en una nueva pestaña"
-                                >Ver código en GitHub</a>
-                            </div>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
+        
         <section class="content-section contact" id="contact" aria-labelledby="contact-title">
             <div class="container">
                 <header class="section-heading contact__heading">
