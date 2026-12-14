@@ -78,7 +78,12 @@ document.addEventListener("click",e=>{
     $("#preview").hidden=!photo;
     $("#sample").hidden=photo;
     $("#dialog-title").textContent=btn.closest("article").querySelector("h3").textContent;
-    if(photo) $("#preview").src=btn.querySelector("img").src;
+    if(photo) {
+      const img=btn.querySelector("img");
+      $("#preview").src=img.src;
+      $("#preview").alt=img.alt;
+      if(btn.closest(".shots")) $("#dialog-title").textContent+=" · "+img.alt;
+    }
     else updateDemo();
     $("dialog").showModal();
   }
